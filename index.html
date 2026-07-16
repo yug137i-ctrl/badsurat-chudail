@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Shanaya, My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Background Effects -->
+<div id="hearts"></div>
+
+<!-- =====================
+        HERO SECTION
+===================== -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>
+            Happy Birthday
+            <br>
+            Shanaya ❤️
+        </h1>
+
+        <p>
+            Today is all about you, my universe ✨
+            <br>
+            A tiny digital world crafted with endless devotion,
+            <br>
+            Just for you, from the depths of my heart ❤️
+        </p>
+
+        <button id="start">
+            🎁 Step Into My Heart
+        </button>
+    </div>
+</section>
+
+<!-- =====================
+        SURPRISE SECTION
+===================== -->
+<section class="surprise-section">
+    <h2>✨ Three Confessions Of My Love ✨</h2>
+
+    <div class="surprise-buttons">
+        <button onclick="showSurprise(1)">✨ The Magic Day</button>
+        <button onclick="showSurprise(2)">💌 My Favorite View</button>
+        <button onclick="showSurprise(3)">💖 A Promise To You</button>
+    </div>
+</section>
+
+<!-- =====================
+        POPUP
+===================== -->
+<div id="popup">
+    <div class="popup-box">
+        <h2 id="popupTitle"></h2>
+        <p id="popupText"></p>
+        <button onclick="closePopup()">Close ❤️</button>
+    </div>
+</div>
+
+<!-- =====================
+        LOVE LETTER
+===================== -->
+<section class="letter">
+    <h2>💌 A Soulful Letter For You</h2>
+
+    <div class="letter-box">
+        <p>
+            My Dearest Shanaya ❤️
+            <br><br>
+            Today is the most beautiful day of the year, because it is the day the rhythm of my life came into this world. I just want to pause time for a moment and tell you how deeply you matter to me.
+            <br><br>
+            Your laughter is my favorite melody, and your happiness is my absolute ultimate priority. Never let that enchanting smile fade, because it has the power to light up my darkest nights.
+            <br><br>
+            May this beautiful year bring you endless peace, immense success, and all the magical moments you deserve. I am holding your hand through it all, today and for all the tomorrows to come.
+            <br><br>
+            — Forever and always yours, Jay ❤️
+        </p>
+    </div>
+</section>
+
+<!-- =====================
+        CAKE SECTION
+===================== -->
+<section class="birthday">
+    <h2>🎂 Close your eyes, make a wish, and let our hearts whisper it...</h2>
+
+    <div class="cake">🎂</div>
+
+    <button id="wish">🕯 Blow The Candle</button>
+    <h3 id="wishText"></h3>
+</section>
+
+<!-- =====================
+        SONG SECTION
+===================== -->
+<section class="song">
+    <h2>🎵 The Sound Of Us</h2>
+    <p>Every single lyric of this melody speaks the words I fail to say... ❤️</p>
+
+    <audio id="birthdaySong">
+        <!-- গানের সঠিক ফাইলনেমটি এখানে আপডেট করা হলো -->
+        <source src="HIGH ON YOU(KoshalWorld.Com).mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="playSong">▶ Play Our Song</button>
+    <button id="pauseSong">⏸ Pause</button>
+</section>
+
+<!-- =====================
+        GIFT SECTION (UPDATED)
+===================== -->
+<section class="gift">
+    <h2>🎁 The Final Surprise</h2>
+    <p class="tap-instruction" style="font-size: 16px; color: rgba(255,255,255,0.7); margin-bottom: 20px; font-style: italic;">
+        Tap on the box to unwrap your secret... ✨
+    </p>
+    <div id="giftBox">🎁</div>
+    <p id="giftMessage" style="opacity: 0; transition: opacity 0.8s ease;"></p>
+</section>
+
+<!-- =====================
+        FINAL SECTION (THE LOVE EXIT - UPDATED)
+===================== -->
+<section class="final" style="position: relative; min-height: 100vh;">
+    <h1>The Love Exit? 🚪💔</h1>
+    
+    <div class="exit-zone">
+        <p class="warning-text" style="font-size: 20px; margin-bottom: 30px;">Are you sure you want to exit from my heart?</p>
+        
+        <div class="btn-wrap" style="position: relative; height: 80px; width: 100%; max-width: 400px; display: flex; justify-content: center; align-items: center;">
+            <!-- শানায়া এই বাটনে মাউস নিতে গেলেই বা টাচ করতে গেলেই এটি পালিয়ে যাবে -->
+            <button id="exitYes" style="position: absolute;">Yes, Let Me Out</button>
+            <button id="exitNo" onclick="stayForever()">No, I'm Staying</button>
+        </div>
+    </div>
+
+    <!-- গোপন ট্র্যাপ মেসেজ যা প্রথমে হাইড করা থাকবে -->
+    <div id="finalLoveMessage" style="display: none; margin-top: 40px; padding: 30px; z-index: 10;">
+        <h2 style="color: #ffd166; text-shadow: 0 0 20px #ff4fa3;">Access Denied! 🔒💖</h2>
+        <p style="font-size: 22px; line-height: 1.8; margin-top: 15px;">
+            You are officially trapped in my heart forever, Shanaya. 
+            <br>
+            There is no exit door here.
+            <br><br>
+            You are, and will always be, my once-in-a-lifetime magic ✨
+            <br><br>
+            <strong>Happy Birthday, My Whole World! ❤️</strong>
+            <br><br>
+            — Forever Yours, Jay
+        </p>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
